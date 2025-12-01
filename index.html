@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منظم المهام</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1 class="header-title">منظم المهام</h1>
+            
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch" for="themeSwitcher">
+                    <input type="checkbox" id="themeSwitcher">
+                    <span class="slider round"></span>
+                </label>
+                <span class="switch-label">تبديل الثيم</span>
+            </div>
+        </header>
+
+        <section class="task-input-section">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="أدخل اسم المهمة الجديدة..." 
+                autocomplete="off" 
+                spellcheck="false"
+            >
+            <button id="addTaskBtn" aria-label="أضف مهمة جديدة">+</button>
+        </section>
+
+        <ul id="taskList" aria-live="polite" aria-relevant="additions removals"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

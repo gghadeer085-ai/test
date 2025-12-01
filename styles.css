@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+:root {
+    /* Light Theme Variables */
+    --light-bg: #f8f8f8;
+    --light-primary: #ffffff;
+    --light-text: #222222;
+    --light-muted: #777777;
+    --light-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    /* Dark Theme Variables */
+    --dark-bg: #121212;
+    --dark-primary: #1f1f1f;
+    --dark-text: #e0e0e0;
+    --dark-muted: #888888;
+    --dark-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+
+    --transition-speed: 0.3s;
+}
+
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    direction: rtl;
+    
+    /* Default theme */
+    background-color: var(--light-bg);
+    color: var(--light-text);
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+body.dark-theme {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+}
+
+.app-container {
+    max-width: 600px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: var(--light-primary);
+    box-shadow: var(--light-shadow);
+    transition: background-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+body.dark-theme .app-container {
+    background-color: var(--dark-primary);
+    box-shadow: var(--dark-shadow);
+}
